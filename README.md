@@ -1,25 +1,26 @@
 # part-design-3
-Aim:
+Aim
+To create a 3D model of a curved track profile using the Sketch, Spline and Rib commands in CATIA 3DEXPERIENCE.
 
-To create a 3D solid model of the given component using 3DEXPERIENCE CATIA Part Design workbench by applying sketching and solid modelling features.
+Procedure
 
-Procedure:
-
-1. Open the 3DEXPERIENCE CATIA software.
-2. Select the Part Design application.
-3. Create a new Part Design file.
-4. Select a reference plane (XY, YZ or ZX plane).
-5. Enter the Sketcher workbench and draw the required 2D geometry using sketching tools.
-6. Apply the necessary geometric and dimensional constraints to the sketch.
+1. Open CATIA 3DEXPERIENCE and select the Part Design application.
+2. Create a new 3D Shape.
+3. Select the required plane and enter the Sketcher workbench.
+4. Draw the required outer boundary using the Line command.
+5. Create the curved path using the Spline command.
+6. Apply the required dimensions and constraints to the sketch.
 7. Exit the Sketcher workbench.
-8. Use the Pad command to convert the 2D sketch into a 3D solid model.
-9. Apply additional features such as Pocket, Hole, Fillet and Chamfer wherever required.
-10. Modify the dimensions according to the given design specifications.
-11. Check the completed 3D model and save the part.
+8. Select the Rib command from the Part Design toolbar.
+9. Select the sketch containing the required profile as the Profile.
+10. Select the curved spline sketch as the Center Curve.
+11. Adjust the rib parameters if required.
+12. Click OK to generate the 3D model.
+13. Check the completed model and save the design.
 
-Result:
+Result
 
-Thus, the required 3D solid model was successfully created using 3DEXPERIENCE CATIA Part Design by applying sketching and solid modelling operations.
+Thus, the 3D model of the curved track was successfully created using the Rib command in CATIA 3DEXPERIENCE.
 
 https://drive.google.com/file/d/1D4gD8jyzwLO1p2oD94BZE1rrvzHHw-Ze/view?usp=drive_link
 
